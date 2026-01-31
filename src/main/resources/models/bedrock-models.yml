@@ -1,0 +1,170 @@
+
+models:
+    - name: us.meta.llama3-3-70b-instruct-v1:0
+      model_id: us.meta.llama3-3-70b-instruct-v1:0
+      display_name: us.meta.llama3-3-70b-instruct-v1:0
+      region: us
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 1.0
+        usd_per1m_output_tokens: 4.0
+    - name: us.anthropic.claude-3-5-sonnet-20241022-v2:0
+      model_id: us.anthropic.claude-3-5-sonnet-20241022-v2:0
+      display_name: us.anthropic.claude-3-5-sonnet-20241022-v2:0
+      region: us
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 3.0
+        usd_per1m_output_tokens: 15.0
+    - name: us.anthropic.claude-sonnet-4-20250514-v1:0
+      model_id: us.anthropic.claude-sonnet-4-20250514-v1:0
+      display_name: us.anthropic.claude-sonnet-4-20250514-v1:0
+      region: us
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 3.0
+        usd_per1m_output_tokens: 15.0
+    - name: eu.anthropic.claude-3-5-sonnet-20240620-v1:0
+      model_id: eu.anthropic.claude-3-5-sonnet-20240620-v1:0
+      display_name: eu.anthropic.claude-3-5-sonnet-20240620-v1:0
+      region: eu
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: eu.anthropic.claude-3-5-sonnet-20241022-v2:0
+      model_id: eu.anthropic.claude-3-5-sonnet-20241022-v2:0
+      display_name: eu.anthropic.claude-3-5-sonnet-20241022-v2:0
+      region: eu
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: eu.anthropic.claude-3-5-haiku-20241022-v1:0
+      model_id: eu.anthropic.claude-3-5-haiku-20241022-v1:0
+      display_name: eu.anthropic.claude-3-5-haiku-20241022-v1:0
+      region: eu
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: eu.anthropic.claude-3-7-sonnet-20250219-v1:0
+      model_id: eu.anthropic.claude-3-7-sonnet-20250219-v1:0
+      display_name: eu.anthropic.claude-3-7-sonnet-20250219-v1:0
+      region: eu
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: eu.anthropic.claude-sonnet-4-20250514-v1:0
+      model_id: eu.anthropic.claude-sonnet-4-20250514-v1:0
+      display_name: eu.anthropic.claude-sonnet-4-20250514-v1:0
+      region: eu
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: eu.anthropic.claude-opus-4-20250514-v1:0
+      model_id: eu.anthropic.claude-opus-4-20250514-v1:0
+      display_name: eu.anthropic.claude-opus-4-20250514-v1:0
+      region: eu
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: us.anthropic.claude-3-5-sonnet-20240620-v1:0
+      model_id: us.anthropic.claude-3-5-sonnet-20240620-v1:0
+      display_name: us.anthropic.claude-3-5-sonnet-20240620-v1:0
+      region: us
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: us.anthropic.claude-3-5-haiku-20241022-v1:0
+      model_id: us.anthropic.claude-3-5-haiku-20241022-v1:0
+      display_name: us.anthropic.claude-3-5-haiku-20241022-v1:0
+      region: us
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: us.anthropic.claude-3-7-sonnet-20250219-v1:0
+      model_id: us.anthropic.claude-3-7-sonnet-20250219-v1:0
+      display_name: us.anthropic.claude-3-7-sonnet-20250219-v1:0
+      region: us
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: us.anthropic.claude-opus-4-20250514-v1:0
+      model_id: us.anthropic.claude-opus-4-20250514-v1:0
+      display_name: us.anthropic.claude-opus-4-20250514-v1:0
+      region: us
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: apac.anthropic.claude-3-5-sonnet-20240620-v1:0
+      model_id: apac.anthropic.claude-3-5-sonnet-20240620-v1:0
+      display_name: apac.anthropic.claude-3-5-sonnet-20240620-v1:0
+      region: apac
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: apac.anthropic.claude-3-5-sonnet-20241022-v2:0
+      model_id: apac.anthropic.claude-3-5-sonnet-20241022-v2:0
+      display_name: apac.anthropic.claude-3-5-sonnet-20241022-v2:0
+      region: apac
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: apac.anthropic.claude-3-5-haiku-20241022-v1:0
+      model_id: apac.anthropic.claude-3-5-haiku-20241022-v1:0
+      display_name: apac.anthropic.claude-3-5-haiku-20241022-v1:0
+      region: apac
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: apac.anthropic.claude-3-7-sonnet-20250219-v1:0
+      model_id: apac.anthropic.claude-3-7-sonnet-20250219-v1:0
+      display_name: apac.anthropic.claude-3-7-sonnet-20250219-v1:0
+      region: apac
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: apac.anthropic.claude-sonnet-4-20250514-v1:0
+      model_id: apac.anthropic.claude-sonnet-4-20250514-v1:0
+      display_name: apac.anthropic.claude-sonnet-4-20250514-v1:0
+      region: apac
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: apac.anthropic.claude-opus-4-20250514-v1:0
+      model_id: apac.anthropic.claude-opus-4-20250514-v1:0
+      display_name: apac.anthropic.claude-opus-4-20250514-v1:0
+      region: apac
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 100
+        usd_per1m_output_tokens: 100
+    - name: openai.gpt-oss-20b-1:0
+      model_id: openai.gpt-oss-20b-1:0
+      display_name: openai.gpt-oss-20b-1:0
+      region: openai
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+        usd_per1m_input_tokens: 3.0
+        usd_per1m_output_tokens: 15.0
+    - name: openai.gpt-oss-120b-1:0
+      model_id: openai.gpt-oss-120b-1:0
+      display_name: openai.gpt-oss-120b-1:0
+      region: openai
+      knowledge_cutoff_date: 2024-04-01
+      pricing_model:
+          usd_per1m_input_tokens: 3.0
+          usd_per1m_output_tokens: 15.0

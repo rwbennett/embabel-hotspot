@@ -1,0 +1,15 @@
+#spring:
+#  ai:
+#    mcp:
+#      client:
+#        sse:
+#          connections:
+#            us_west_2:
+#              url: http://localhost:8082
+#              sse-endpoint: http://localhost:8082/sse
+#
+#app:
+#  authentication:
+#    validateToken: false
+#  regions-override:
+#    - US_WEST

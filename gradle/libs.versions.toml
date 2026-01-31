@@ -1,0 +1,121 @@
+[versions]
+aws = "2.34.5"
+embable = "0.3.3-SNAPSHOT"
+jacoco = "0.8.13"
+java = "24"
+jinjava = "2.8.1"
+kluent = "1.73"
+kotlin = "2.2.20"
+kotlin-logging = "3.0.5"
+kotlinx-serialization = "1.9.0"
+ktlint = "1.7.1"
+mockk = "1.14.5"
+mockk-spring = "4.0.2"
+prometheus-micrometer = "1.15.4"
+sonarqube = "6.3.1.5724"
+spotless = "8.0.0"
+spring-ai = "1.1.0"
+spring-boot = "3.5.6"
+spring-dependency-management = "1.1.7"
+v-update = "0.53.0"
+vc-update = "1.0.1"
+
+[libraries]
+# EmBable
+embable-agent-api = { module = "com.embabel.agent:embabel-agent-api", version.ref = "embable" }
+embable-agent-starter = { module = "com.embabel.agent:embabel-agent-starter", version.ref = "embable" }
+embable-agent-test = { module = "com.embabel.agent:embabel-agent-test", version.ref = "embable" }
+embabel-agent-bedrock-autoconfigure = { module = "com.embabel.agent:embabel-agent-bedrock-autoconfigure", version.ref = "embable" }
+jinjava = { module = "com.hubspot.jinjava:jinjava", version.ref = "jinjava"}
+# Testing
+kluent = { module = "org.amshove.kluent:kluent", version.ref = "kluent" }
+# Logging
+# Kotlin
+kotlin-logging = { module = "io.github.microutils:kotlin-logging-jvm", version.ref = "kotlin-logging" }
+kotlin-reflect = { module = "org.jetbrains.kotlin:kotlin-reflect" }
+kotlin-test-junit5 = { module = "org.jetbrains.kotlin:kotlin-test-junit5" }
+# Kotlin Serialization
+kotlinx-serialization-core = { module = "org.jetbrains.kotlinx:kotlinx-serialization-core", version.ref = "kotlinx-serialization" }
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
+# Monitoring
+prometheus-micrometer = { module = "io.micrometer:micrometer-registry-prometheus", version.ref = "prometheus-micrometer" }
+# mockk
+mockk-core = { module = "io.mockk:mockk", version.ref = "mockk" }
+mockk-spring = { module = "com.ninja-squad:springmockk", version.ref = "mockk-spring" }
+# AWS
+software-amazon-awssdk-sso = { module = "software.amazon.awssdk:sso", version.ref = "aws" }
+software-amazon-awssdk-ssooidc = { module = "software.amazon.awssdk:ssooidc", version.ref = "aws" }
+software-amazon-awssdk-bedrockruntime = { module = "software.amazon.awssdk:bedrockruntime", version.ref = "aws" }
+
+# Spring AI
+spring-ai-mcp-server = { module = "org.springframework.ai:spring-ai-starter-mcp-server-webmvc", version.ref = "spring-ai" }
+# Spring Boot
+spring-boot-configuration-processor = { module = "org.springframework.boot:spring-boot-configuration-processor", version.ref = "spring-boot" }
+spring-boot-devtools = { module = "org.springframework.boot:spring-boot-devtools", version.ref = "spring-boot" }
+spring-boot-starter-actuator = { module = "org.springframework.boot:spring-boot-starter-actuator", version.ref = "spring-boot" }
+spring-boot-starter-jetty = { module = "org.springframework.boot:spring-boot-starter-jetty", version.ref = "spring-boot" }
+spring-boot-starter-oauth2-resource-server = { module = "org.springframework.boot:spring-boot-starter-oauth2-resource-server", version.ref = "spring-boot" }
+spring-boot-starter-security = { module = "org.springframework.boot:spring-boot-starter-security", version.ref = "spring-boot" }
+spring-boot-starter-test = { module = "org.springframework.boot:spring-boot-starter-test", version.ref = "spring-boot" }
+spring-boot-starter-web = { module = "org.springframework.boot:spring-boot-starter-web", version.ref = "spring-boot" }
+spring-boot-starter-webflux = { module = "org.springframework.boot:spring-boot-starter-webflux", version.ref = "spring-boot" }
+
+[bundles]
+aws = [
+    "software-amazon-awssdk-sso",
+    "software-amazon-awssdk-ssooidc",
+    "software-amazon-awssdk-bedrockruntime",
+]
+embable-client = [
+    "embable-agent-api",
+    "embable-agent-starter",
+    "embabel-agent-bedrock-autoconfigure",
+    "jinjava"
+]
+kotlin-core = [
+    "kotlin-logging",
+    "kotlin-reflect",
+    "kotlinx-serialization-core",
+    "kotlinx-serialization-json",
+]
+prometheus = [
+    "prometheus-micrometer",
+]
+#    "kotlinx-datetime",
+spring-ai = [
+    "spring-ai-mcp-server",
+]
+spring-boot-core = [
+    "spring-boot-configuration-processor",
+    "spring-boot-starter-actuator",
+    "spring-boot-starter-oauth2-resource-server",
+    "spring-boot-starter-security",
+]
+spring-boot-web = [
+    "spring-boot-starter-web",
+    "spring-boot-starter-jetty",
+    "spring-boot-starter-webflux",
+]
+testing-core = [
+    "kluent",
+    "kotlin-test-junit5",
+    "spring-boot-starter-test",
+]
+testing-embable = [
+    "embable-agent-test",
+]
+testing-mockk = [
+    "mockk-core",
+    "mockk-spring",
+]
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+kotlin-spring = { id = "org.jetbrains.kotlin.plugin.spring", version.ref = "kotlin" }
+sonar = { id = "org.sonarqube", version.ref = "sonarqube" }
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
+spring-boot = { id = "org.springframework.boot", version.ref = "spring-boot" }
+spring-dependency-management = { id = "io.spring.dependency-management", version.ref = "spring-dependency-management" }
+vUpdate = { id = "com.github.ben-manes.versions", version.ref = "v-update" }
+vcUpdate = { id = "nl.littlerobots.version-catalog-update", version.ref = "vc-update" }

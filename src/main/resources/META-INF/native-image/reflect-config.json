@@ -1,0 +1,12 @@
+[
+    {
+        "name": "org.springframework.boot.actuate.info.InfoContributor",
+        "allDeclaredMethods": true
+    },
+    {
+        "name": "org.springframework.boot.actuate.info.Info$Builder",
+        "allDeclaredMethods": true,
+        "allDeclaredFields": true,
+        "allDeclaredConstructors": true
+    }
+]

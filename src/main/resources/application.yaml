@@ -1,0 +1,99 @@
+spring:
+  application:
+    name: ai-agent
+  config:
+    import: optional:configtree:/properties/
+  devtools:
+    restart:
+      enabled: false
+    livereload:
+      enabled: false
+    add-properties: false
+  threads:
+    virtual:
+      enabled: true
+  ai:
+    bedrock:
+      aws:
+        region: us-west-2
+
+    chat:
+      client:
+        enabled: true
+    mcp:
+      server:
+        name: example_ai_agent
+        version: 1.0.0
+        type: SYNC
+        sse-message-endpoint: /ai-agent/mcp/message
+        sse-endpoint: /ai-agent/sse
+        capabilities:
+          tool: true
+          resource: false
+          prompt: false
+          completion: false
+        request-timeout: 30s
+      client:
+        enabled: true
+        name: example_ai_agent
+        version: 1.0.0
+        initialized: true
+        type: sync
+        root-change-notification: true
+        toolcallback:
+          enabled: true
+        request-timeout: 30s
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+        exclude: beans
+  info:
+    git:
+      mode: full
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: when_authorized
+      show-components: always
+      group:
+        liveness:
+          include: livenessState
+        readiness:
+          include: readinessState
+    metrics:
+      access: unrestricted
+
+app:
+  bedrock:
+    region: us-west-2
+  authentication:
+    validateToken: false
+logging:
+  level:
+    org:
+      springframework:
+        ai: INFO
+    software:
+      amazon: INFO
+    io:
+      modelcontextprotocol:
+        spec: INFO
+        server: INFO
+        client: INFO
+    com:
+      embabel:
+        agent: DEBUG
+embabel:
+  models:
+    default-llm: openai.gpt-oss-20b-1:0
+    llms:
+      cheapest: us.meta.llama3-3-70b-instruct-v1:0
+      best: openai.gpt-oss-20b-1:0
+  agent:
+    platform:
+      # Enable concurrent actions
+      process-type: CONCURRENT

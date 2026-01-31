@@ -1,0 +1,11 @@
+embabel:
+  models:
+    default-llm: openai.gpt-oss-20b-1:0
+    llms:
+      cheapest: us.meta.llama3-3-70b-instruct-v1:0
+      best: openai.gpt-oss-20b-1:0
+logging:
+  level:
+    com.embabel.agent: INFO
+    com.embabel.agent.mcpserver: INFO
+

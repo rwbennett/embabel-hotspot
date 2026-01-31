@@ -1,0 +1,19 @@
+{
+    "properties": [
+        {
+            "name": "embabel.models.default-llm",
+            "type": "java.lang.String",
+            "description": "The default llm to use."
+        },
+        {
+            "name": "embabel.models.llms.cheapest",
+            "type": "java.lang.String",
+            "description": "The cheapest LLM to use."
+        },
+        {
+            "name": "embabel.models.llms.best",
+            "type": "java.lang.String",
+            "description": "The most complete (effective) model to use."
+        }
+    ]
+}
